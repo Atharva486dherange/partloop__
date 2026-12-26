@@ -1,0 +1,167 @@
+{
+  "id": "thinkpad-t480",
+  "manufacturer": "Lenovo",
+  "model": "ThinkPad T480",
+  "variants": [
+    "20L5",
+    "20L6"
+  ],
+  "illustration": "/t480-schematic.svg",
+  "verification": "VERIFIED",
+  "verified_on": "2026-12-25",
+  "summary": "14-inch ThinkPad with two memory sockets and configuration-dependent storage, battery and display options.",
+  "sources": {
+    "psref": {
+      "title": "Lenovo ThinkPad T480 platform specifications",
+      "url": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T480/ThinkPad_T480_Spec.PDF"
+    },
+    "manual": {
+      "title": "Lenovo ThinkPad T480 Hardware Maintenance Manual",
+      "url": "https://download.lenovo.com/pccbbs/mobiles_pdf/t480_hmm_en.pdf"
+    },
+    "service": {
+      "title": "Lenovo removal and replacement reference",
+      "url": "https://support.lenovo.com/us/en/solutions/ht510663"
+    },
+    "ifixit": {
+      "title": "iFixit ThinkPad T480 repair guide index",
+      "url": "https://www.ifixit.com/Device/Lenovo_ThinkPad_T480"
+    },
+    "battery_fru": {
+      "url": "https://www.ifixit.com/Parts/Lenovo_ThinkPad_T480/Batteries",
+      "title": "iFixit battery FRU reference 01AV423"
+    },
+    "keyboard_fru": {
+      "url": "https://www.ifixit.com/products/01hx431-lenovo-keyboard-for-thinkpad-t480-notebook",
+      "title": "iFixit keyboard FRU reference 01HX431"
+    }
+  },
+  "components": [
+    {
+      "id": "battery",
+      "name": "Battery",
+      "interface_form": "Internal and external lithium-ion packs",
+      "specification": "Optional 24 Wh internal pack; 24, 48 or 72 Wh external options",
+      "constraint": "Lenovo-approved pack for the exact unit and battery position is required. Swelling or damage blocks recovery.",
+      "source_ids": [
+        "psref",
+        "manual",
+        "service",
+        "battery_fru"
+      ],
+      "part_number": null,
+      "verification": "VERIFIED",
+      "compatibility": "UNKNOWN",
+      "reference_frus": [
+        "01AV423"
+      ]
+    },
+    {
+      "id": "ram",
+      "name": "Memory",
+      "interface_form": "DDR4 SO-DIMM",
+      "specification": "Two sockets, up to 32 GB total at up to DDR4-2400",
+      "constraint": "Confirm socket type, module capacity and platform limits.",
+      "source_ids": [
+        "psref",
+        "manual"
+      ],
+      "part_number": null,
+      "verification": "VERIFIED",
+      "compatibility": "UNKNOWN"
+    },
+    {
+      "id": "storage",
+      "name": "Storage",
+      "interface_form": "2.5-inch SATA or M.2 2280 PCIe NVMe, depending on configuration",
+      "specification": "Primary 2.5-inch and M.2 arrangements share the same bay.",
+      "constraint": "Match the actual drive, adapter, cable and bay configuration. The drive may contain personal data.",
+      "source_ids": [
+        "psref",
+        "manual",
+        "service"
+      ],
+      "part_number": null,
+      "verification": "VERIFIED",
+      "compatibility": "UNKNOWN"
+    },
+    {
+      "id": "display",
+      "name": "Display",
+      "interface_form": "14-inch panel assembly; interface depends on the fitted panel",
+      "specification": "HD, FHD and WQHD options; optional touch is FHD.",
+      "constraint": "Match original panel, cable and touch configuration before selecting a replacement.",
+      "source_ids": [
+        "psref",
+        "manual"
+      ],
+      "part_number": null,
+      "verification": "VERIFIED",
+      "compatibility": "UNKNOWN"
+    },
+    {
+      "id": "keyboard",
+      "name": "Keyboard",
+      "interface_form": "Six-row keyboard assembly with ribbon connection",
+      "specification": "Backlighting is configuration dependent.",
+      "constraint": "Confirm language layout, backlight and the exact Lenovo FRU.",
+      "source_ids": [
+        "psref",
+        "manual",
+        "service",
+        "keyboard_fru"
+      ],
+      "part_number": null,
+      "verification": "VERIFIED",
+      "compatibility": "UNKNOWN",
+      "reference_frus": [
+        "01HX431"
+      ]
+    },
+    {
+      "id": "fan",
+      "name": "Cooling fan",
+      "interface_form": "Fan and heat-sink assembly with system-board connection",
+      "specification": "The maintenance manual documents distinct thermal assemblies for integrated and discrete graphics.",
+      "constraint": "Match the graphics configuration and the exact thermal FRU.",
+      "source_ids": [
+        "manual",
+        "service",
+        "ifixit"
+      ],
+      "part_number": null,
+      "verification": "VERIFIED",
+      "compatibility": "UNKNOWN"
+    },
+    {
+      "id": "motherboard",
+      "name": "System board",
+      "interface_form": "Model-specific system-board assembly",
+      "specification": "Platform configurations include integrated and optional discrete graphics.",
+      "constraint": "Use the exact machine configuration and approved system-board FRU.",
+      "source_ids": [
+        "psref",
+        "manual",
+        "service"
+      ],
+      "part_number": null,
+      "verification": "VERIFIED",
+      "compatibility": "UNKNOWN"
+    },
+    {
+      "id": "wireless",
+      "name": "Wireless card",
+      "interface_form": "M.2 WLAN card",
+      "specification": "Intel Dual Band Wireless-AC 8265 is documented in the platform specifications.",
+      "constraint": "Confirm the original card, antenna connections and approved replacement for the unit.",
+      "source_ids": [
+        "psref",
+        "manual",
+        "service"
+      ],
+      "part_number": null,
+      "verification": "VERIFIED",
+      "compatibility": "UNKNOWN"
+    }
+  ]
+}

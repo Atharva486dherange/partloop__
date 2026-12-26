@@ -1,0 +1,17 @@
+{
+  "name": "partloop",
+  "private": true,
+  "workspaces": [
+    "apps/web"
+  ],
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "npm run dev -w @partloop/web",
+    "build": "npm run build -w @partloop/web",
+    "start": "npm run start -w @partloop/web",
+    "lint": "npm run lint -w @partloop/web",
+    "typecheck": "npm run typecheck -w @partloop/web"
+  }
+}

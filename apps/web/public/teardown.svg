@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 560" role="img" aria-labelledby="name">
+  <title id="name">Exploded handset on an electronics workbench</title>
+  <defs>
+    <linearGradient id="bench" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#bbb8a3"/><stop offset=".58" stop-color="#d1cbb7"/><stop offset="1" stop-color="#a8aa96"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="1" y2="1">
+      <stop stop-color="#64716a"/><stop offset=".3" stop-color="#202d2a"/><stop offset=".76" stop-color="#111917"/><stop offset="1" stop-color="#4d5750"/>
+    </linearGradient>
+    <linearGradient id="steel" x2="1" y2=".3">
+      <stop stop-color="#5a635a"/><stop offset=".2" stop-color="#c0c1ad"/><stop offset=".48" stop-color="#777f72"/><stop offset=".86" stop-color="#cccbbc"/><stop offset="1" stop-color="#747a6c"/>
+    </linearGradient>
+    <linearGradient id="cell" x2="1" y2="1">
+      <stop stop-color="#6b6f63"/><stop offset=".38" stop-color="#3e463e"/><stop offset="1" stop-color="#272e29"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0v34" fill="none" stroke="#434f40" stroke-opacity=".14" stroke-width="1"/>
+    </pattern>
+    <pattern id="traces" width="15" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 4h6l3 4h6M0 10h4" fill="none" stroke="#b4b68a" stroke-opacity=".45" stroke-width=".8"/>
+      <circle cx="4" cy="10" r=".8" fill="#d1be79"/>
+    </pattern>
+    <filter id="shadow" x="-50%" y="-35%" width="210%" height="185%">
+      <feDropShadow dx="15" dy="17" stdDeviation="12" flood-color="#222920" flood-opacity=".43"/>
+      <feDropShadow dx="2" dy="4" stdDeviation="1.7" flood-color="#282b25" flood-opacity=".63"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".59" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <g id="screw">
+      <circle r="4.1" fill="#303b33"/><circle cx="-.5" cy="-.6" r="2.9" fill="#9b9e8c"/>
+      <path d="M-2 0h4M0-2v4" stroke="#3d453d" stroke-width=".8"/>
+    </g>
+    <g id="chip">
+      <rect width="35" height="36" rx="2" fill="#a7a993"/>
+      <path d="M4 0v36m5-36v36m5-36v36m5-36v36m5-36v36m5-36v36m5-36v36M0 5h35M0 11h35M0 17h35M0 23h35M0 29h35" stroke="#383e34" stroke-width="1.1"/>
+      <rect x="2" y="2" width="31" height="32" rx="2" fill="#313b35"/>
+      <path d="M8 13h14m-14 5h18m-18 8h11" stroke="#8f9685" stroke-width="1" opacity=".65"/>
+    </g>
+  </defs>
+  <path fill="url(#bench)" d="M0 0h680v560H0z"/>
+  <path fill="url(#grid)" d="M0 0h680v560H0z"/>
+  <path d="M28 40V28h12m600 0h12v12M28 520v12h12m600 0h12v-12" stroke="#465245" fill="none" stroke-width="1.2"/>
+  <g transform="translate(167 55) rotate(21)" filter="url(#shadow)">
+    <rect width="157" height="325" rx="19" fill="#222923"/>
+    <rect x="2" y="2" width="152" height="317" rx="18" fill="url(#steel)" stroke="#dddaca"/>
+    <rect x="5" y="5" width="146" height="310" rx="15" fill="#0d1612"/>
+    <rect x="9" y="10" width="138" height="299" rx="13" fill="url(#glass)" stroke="#718078" stroke-width=".8"/>
+    <path d="M16 125 139 87v26L16 162Z" fill="#c0d0bd" opacity=".085"/>
+    <path d="M14 214 142 174v8L14 231Z" fill="#c0d0bd" opacity=".055"/>
+    <rect x="62" y="16" width="31" height="4" rx="2" fill="#0b1713"/>
+    <circle cx="99" cy="18" r="2" fill="#718178"/>
+    <path d="M63 297h30" stroke="#7d877d" stroke-linecap="round" opacity=".62"/>
+  </g>
+  <g transform="translate(503 178) rotate(21)" filter="url(#shadow)">
+    <rect width="151" height="324" rx="20" fill="#303a33"/>
+    <rect x="2" y="1" width="147" height="318" rx="18" fill="url(#steel)" stroke="#dddbcb"/>
+    <rect x="9" y="9" width="133" height="300" rx="13" fill="#4e584c" stroke="#373f35"/>
+    <rect x="16" y="16" width="119" height="282" rx="9" fill="url(#steel)" stroke="#949989"/>
+    <rect x="24" y="86" width="104" height="181" rx="4" fill="#666e62" stroke="#a3a899"/>
+    <path d="M31 93h89v166H31z" fill="#737d70" stroke="#545e51"/>
+    <path d="M37 101h77M37 108h77M37 251h77" stroke="#9b9f8e" opacity=".65"/>
+    <rect x="22" y="24" width="63" height="50" rx="9" fill="#373f36" stroke="#c3c4b0"/>
+    <circle cx="40" cy="42" r="11" fill="#1b221d" stroke="#868c7a" stroke-width="2"/>
+    <circle cx="65" cy="57" r="10" fill="#222b24" stroke="#8b907f" stroke-width="2"/>
+    <circle cx="39" cy="42" r="5" fill="#45594e"/><circle cx="65" cy="56" r="4" fill="#516558"/>
+    <path d="M30 282h89m-87 5h85" stroke="#4d584c" stroke-width="2" stroke-dasharray="3 4"/>
+    <use href="#screw" x="16" y="81"/><use href="#screw" x="136" y="81"/>
+    <use href="#screw" x="16" y="278"/><use href="#screw" x="136" y="278"/>
+  </g>
+  <g transform="translate(343 117) rotate(21)" filter="url(#shadow)">
+    <path d="M0 9Q0 0 10 0h108q9 0 9 8v51h-25v41H72V65H15V47H0Z" fill="#243e31" stroke="#c2ab77" stroke-width="1.4"/>
+    <path d="M4 7h119v49h-24v40H75V61H19V44H4Z" fill="url(#traces)"/>
+    <use href="#chip" x="23" y="14"/><use href="#chip" x="72" y="8"/>
+    <rect x="67" y="49" width="27" height="12" fill="#b0a385"/>
+    <path d="M69 50v10m4-10v10m4-10v10m4-10v10m4-10v10m4-10v10" stroke="#524c37"/>
+    <use href="#screw" x="9" y="10"/><use href="#screw" x="116" y="46"/><use href="#screw" x="86" y="87"/>
+  </g>
+  <g transform="translate(304 225) rotate(21)" filter="url(#shadow)">
+    <rect x="2" y="2" width="117" height="167" rx="6" fill="#1f2821"/>
+    <rect width="116" height="165" rx="6" fill="url(#cell)" stroke="#909480"/>
+    <path d="M8 8h100v149H8z" fill="none" stroke="#899282" stroke-opacity=".65"/>
+    <path d="M9 15h97m-97 134h97" stroke="#a3a99a" opacity=".34"/>
+    <path d="M79 0v-13h19v13" fill="#b18b4c" stroke="#54462c"/>
+    <path d="M26 74h64m-64 7h43m-43 7h53m-53 21h64m-64 5h53m-53 5h56" stroke="#bac0b0" stroke-opacity=".55"/>
+    <path d="M27 95h32" stroke="#bac0b0" stroke-opacity=".55" stroke-dasharray="1 2"/>
+    <text x="25" y="65" fill="#c5c9b8" font-family="monospace" font-size="8" letter-spacing="1">LI-ION CELL</text>
+  </g>
+  <g transform="translate(245 398) rotate(21)" filter="url(#shadow)">
+    <path d="M0 8h28V0h83v31H16v-6H0z" fill="#294535" stroke="#a99c71"/>
+    <path d="M3 10h28V3h77v25H19v-5H3z" fill="url(#traces)"/>
+    <rect x="45" y="12" width="26" height="13" rx="2" fill="#9ca08c" stroke="#252f25"/>
+    <rect x="49" y="17" width="18" height="5" rx="1" fill="#323b33"/>
+    <use href="#screw" x="19" y="16"/><use href="#screw" x="99" y="13"/>
+  </g>
+  <g filter="url(#shadow)">
+    <use href="#screw" x="171" y="405"/><use href="#screw" x="187" y="415"/>
+    <use href="#screw" x="202" y="425"/><use href="#screw" x="217" y="436"/>
+    <use href="#screw" x="497" y="135"/><use href="#screw" x="513" y="142"/>
+  </g>
+  <path d="M73 171H45v55m423-115h80v-43m-183 414v26h59" fill="none" stroke="#455346" stroke-width="1" opacity=".72"/>
+  <g fill="#3a493d" font-family="monospace" letter-spacing="1.5" font-size="10">
+    <text x="45" y="243">DISPLAY</text><text x="500" y="58">CHASSIS</text><text x="431" y="512">CELL</text>
+  </g>
+  <path filter="url(#grain)" opacity=".12" style="mix-blend-mode:multiply" d="M0 0h680v560H0z"/>
+</svg>
